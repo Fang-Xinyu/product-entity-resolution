@@ -1,0 +1,16 @@
+[
+  {
+    "id": "A01",
+    "name": "Apple iPhone 15 128G 黑色",
+    "brand": "Apple",
+    "model": "iPhone 15",
+    "specs": "128G 黑色"
+  },
+  {
+    "id": "A02",
+    "name": "Sony WH-1000XM5 头戴式无线降噪耳机 铂金银",
+    "brand": "Sony",
+    "model": "WH-1000XM5",
+    "specs": "铂金银"
+  }
+]
