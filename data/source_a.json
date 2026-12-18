@@ -12,5 +12,61 @@
     "brand": "Sony",
     "model": "WH-1000XM5",
     "specs": "铂金银"
+  },
+  {
+    "id": "A03",
+    "name": "Huawei Mate 60 12GB+512GB 雅川青",
+    "brand": "Huawei",
+    "model": "Mate 60",
+    "specs": "12GB+512GB 雅川青"
+  },
+  {
+    "id": "A04",
+    "name": "小米 14 16GB+512GB 黑色 智能手机",
+    "brand": "小米",
+    "model": "14",
+    "specs": "16GB+512GB 黑色"
+  },
+  {
+    "id": "A05",
+    "name": "Apple AirPods Max 头戴式无线降噪耳机 银色",
+    "brand": "Apple",
+    "model": "AirPods Max",
+    "specs": "银色"
+  },
+  {
+    "id": "A06",
+    "name": "罗技 MX Master 3S 无线蓝牙静音办公鼠标 石墨黑",
+    "brand": "罗技",
+    "model": "MX Master 3S",
+    "specs": "石墨黑"
+  },
+  {
+    "id": "A07",
+    "name": "联想 拯救者 Y9000P 轻薄电竞笔记本电脑 16英寸 32G 1T",
+    "brand": "联想",
+    "model": "",
+    "specs": "16英寸 32G 1T"
+  },
+  {
+    "id": "A08",
+    "name": "Nintendo Switch OLED 64G 白色 游戏机",
+    "brand": "Nintendo",
+    "model": "Switch OLED",
+    "specs": "64G 白色"
+  },
+  {
+    "id": "A09",
+    "name": "Huawei Mate 60 Pro 12GB+512GB 雅川青",
+    "brand": "Huawei",
+    "model": "Mate 60 Pro",
+    "specs": "12GB+512GB 雅川青"
+  },
+  {
+    "id": "A10",
+    "name": "小米 14 Pro 16GB+512GB 黑色 5G智能手机",
+    "brand": "小米",
+    "model": "14 Pro",
+    "specs": "16GB+512GB 黑色"
   }
 ]
