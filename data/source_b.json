@@ -12,5 +12,61 @@
     "brand": "Apple",
     "model": "iPhone 15 Pro",
     "specs": "128G 黑色"
+  },
+  {
+    "id": "B03",
+    "name": "【正品保障】铂金银 索尼 WH-1000XM5 无线降噪头戴式耳机 顺丰包邮",
+    "brand": "索尼",
+    "model": "WH-1000XM5",
+    "specs": "铂金银"
+  },
+  {
+    "id": "B04",
+    "name": "【官方直营】雅川青 华为 Mate 60 12+512G 5G旗舰手机",
+    "brand": "华为",
+    "model": "Mate 60",
+    "specs": "12+512G 雅川青"
+  },
+  {
+    "id": "B05",
+    "name": "小米 14 16GB+512GB 黑色 5G智能手机",
+    "brand": "小米",
+    "model": "14",
+    "specs": "16GB+512GB 黑色"
+  },
+  {
+    "id": "B06",
+    "name": "Apple AirPods Max 无线降噪头戴式耳机 银色 【正品保障】",
+    "brand": "Apple",
+    "model": "AirPods Max",
+    "specs": ""
+  },
+  {
+    "id": "B07",
+    "name": "【官方直营】石墨黑 静音办公无线蓝牙鼠标 罗技 MX Master 3S 正品保障",
+    "brand": "",
+    "model": "MX Master 3S",
+    "specs": "石墨黑"
+  },
+  {
+    "id": "B08",
+    "name": "【官方直营】32G 1T 16英寸 电竞轻薄笔记本电脑 联想 拯救者 Y9000P 顺丰包邮",
+    "brand": "联想",
+    "model": "Y9000P",
+    "specs": ""
+  },
+  {
+    "id": "B09",
+    "name": "【正品保障】白色 任天堂 Switch OLED 便携游戏机 64GB",
+    "brand": "",
+    "model": "Switch OLED",
+    "specs": "64GB 白色"
+  },
+  {
+    "id": "B10",
+    "name": "Sony WH-1000XM4 头戴式无线降噪耳机 铂金银",
+    "brand": "Sony",
+    "model": "WH-1000XM4",
+    "specs": "铂金银"
   }
 ]
