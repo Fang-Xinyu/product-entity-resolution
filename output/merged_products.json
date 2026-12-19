@@ -1,0 +1,130 @@
+[
+  {
+    "id": "M01",
+    "name": "【官方直营】黑色 128GB 苹果15 智能手机",
+    "brand": "Apple",
+    "model": "iPhone 15",
+    "specs": "128GB 黑色",
+    "source_ids": [
+      "A01",
+      "B01"
+    ]
+  },
+  {
+    "id": "M02",
+    "name": "【正品保障】铂金银 索尼 WH-1000XM5 无线降噪头戴式耳机 顺丰包邮",
+    "brand": "Sony",
+    "model": "WH-1000XM5",
+    "specs": "铂金银",
+    "source_ids": [
+      "A02",
+      "B03"
+    ]
+  },
+  {
+    "id": "M03",
+    "name": "【官方直营】雅川青 华为 Mate 60 12+512G 5G旗舰手机",
+    "brand": "Huawei",
+    "model": "Mate 60",
+    "specs": "12GB+512GB 雅川青",
+    "source_ids": [
+      "A03",
+      "B04"
+    ]
+  },
+  {
+    "id": "M04",
+    "name": "小米 14 16GB+512GB 黑色 5G智能手机",
+    "brand": "小米",
+    "model": "14",
+    "specs": "16GB+512GB 黑色",
+    "source_ids": [
+      "A04",
+      "B05"
+    ]
+  },
+  {
+    "id": "M05",
+    "name": "Apple AirPods Max 无线降噪头戴式耳机 银色 【正品保障】",
+    "brand": "Apple",
+    "model": "AirPods Max",
+    "specs": "银色",
+    "source_ids": [
+      "A05",
+      "B06"
+    ]
+  },
+  {
+    "id": "M06",
+    "name": "【官方直营】石墨黑 静音办公无线蓝牙鼠标 罗技 MX Master 3S 正品保障",
+    "brand": "罗技",
+    "model": "MX Master 3S",
+    "specs": "石墨黑",
+    "source_ids": [
+      "A06",
+      "B07"
+    ]
+  },
+  {
+    "id": "M07",
+    "name": "【官方直营】32G 1T 16英寸 电竞轻薄笔记本电脑 联想 拯救者 Y9000P 顺丰包邮",
+    "brand": "联想",
+    "model": "Y9000P",
+    "specs": "16英寸 32G 1T",
+    "source_ids": [
+      "A07",
+      "B08"
+    ]
+  },
+  {
+    "id": "M08",
+    "name": "【正品保障】白色 任天堂 Switch OLED 便携游戏机 64GB",
+    "brand": "Nintendo",
+    "model": "Switch OLED",
+    "specs": "64GB 白色",
+    "source_ids": [
+      "A08",
+      "B09"
+    ]
+  },
+  {
+    "id": "M09",
+    "name": "Huawei Mate 60 Pro 12GB+512GB 雅川青",
+    "brand": "Huawei",
+    "model": "Mate 60 Pro",
+    "specs": "12GB+512GB 雅川青",
+    "source_ids": [
+      "A09"
+    ]
+  },
+  {
+    "id": "M10",
+    "name": "小米 14 Pro 16GB+512GB 黑色 5G智能手机",
+    "brand": "小米",
+    "model": "14 Pro",
+    "specs": "16GB+512GB 黑色",
+    "source_ids": [
+      "A10"
+    ]
+  },
+  {
+    "id": "M11",
+    "name": "Apple iPhone 15 Pro 128G 黑色",
+    "brand": "Apple",
+    "model": "iPhone 15 Pro",
+    "specs": "128G 黑色",
+    "source_ids": [
+      "B02"
+    ]
+  },
+  {
+    "id": "M12",
+    "name": "Sony WH-1000XM4 头戴式无线降噪耳机 铂金银",
+    "brand": "Sony",
+    "model": "WH-1000XM4",
+    "specs": "铂金银",
+    "source_ids": [
+      "B10"
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+algorithm,threshold,id_a,id_b,label,score,error_type,note
+matcher_char,0.60,A01,B01,1,0.0417,FN,正样本陷阱：中英文品牌混写 + 词序颠倒 + 促销词干扰
+matcher_char,0.60,A02,B03,1,0.4211,FN,正样本：中英文品牌混写（Sony/索尼）+ 词序颠倒 + 促销噪音
+matcher_char,0.60,A03,B04,1,0.4000,FN,正样本：中英文品牌混写（Huawei/华为）+ 规格简写 + 促销噪音
+matcher_char,0.60,A06,B07,1,0.1463,FN,正样本：词序大幅颠倒 + 促销噪音 + 属性缺省（B07 的 brand 为空）
+matcher_char,0.60,A07,B08,1,0.2174,FN,正样本：词序颠倒 + 促销噪音 + 双向属性缺省（A07 缺 model、B08 缺 specs）
+matcher_char,0.60,A08,B09,1,0.3714,FN,正样本：中英文品牌混写（Nintendo/任天堂）+ 词序颠倒 + 属性缺省（B09 的 brand 为空）
+matcher_char,0.60,A01,B02,0,0.8519,FP,负样本陷阱：名称高度相似，仅型号差一个 Pro
+matcher_char,0.60,A02,B10,0,0.9655,FP,负样本陷阱：名称仅末位数字不同（WH-1000XM5 vs WH-1000XM4），纯字符相似度极高
+matcher_char,0.60,A10,B05,0,0.8667,FP,负样本陷阱：同品牌名称与规格高度重合，仅型号差一个 Pro（14 Pro vs 14）
+matcher_char,0.80,A01,B01,1,0.0417,FN,正样本陷阱：中英文品牌混写 + 词序颠倒 + 促销词干扰
+matcher_char,0.80,A02,B03,1,0.4211,FN,正样本：中英文品牌混写（Sony/索尼）+ 词序颠倒 + 促销噪音
+matcher_char,0.80,A03,B04,1,0.4000,FN,正样本：中英文品牌混写（Huawei/华为）+ 规格简写 + 促销噪音
+matcher_char,0.80,A05,B06,1,0.6486,FN,正样本：词序微调 + 促销噪音 + 属性缺省（B06 的 specs 为空）
+matcher_char,0.80,A06,B07,1,0.1463,FN,正样本：词序大幅颠倒 + 促销噪音 + 属性缺省（B07 的 brand 为空）
+matcher_char,0.80,A07,B08,1,0.2174,FN,正样本：词序颠倒 + 促销噪音 + 双向属性缺省（A07 缺 model、B08 缺 specs）
+matcher_char,0.80,A08,B09,1,0.3714,FN,正样本：中英文品牌混写（Nintendo/任天堂）+ 词序颠倒 + 属性缺省（B09 的 brand 为空）
+matcher_char,0.80,A01,B02,0,0.8519,FP,负样本陷阱：名称高度相似，仅型号差一个 Pro
+matcher_char,0.80,A02,B10,0,0.9655,FP,负样本陷阱：名称仅末位数字不同（WH-1000XM5 vs WH-1000XM4），纯字符相似度极高
+matcher_char,0.80,A10,B05,0,0.8667,FP,负样本陷阱：同品牌名称与规格高度重合，仅型号差一个 Pro（14 Pro vs 14）
+matcher_tfidf,0.60,A01,B02,0,0.9384,FP,负样本陷阱：名称高度相似，仅型号差一个 Pro
+matcher_tfidf,0.60,A02,B10,0,0.8846,FP,负样本陷阱：名称仅末位数字不同（WH-1000XM5 vs WH-1000XM4），纯字符相似度极高
+matcher_tfidf,0.60,A09,B04,0,0.8058,FP,负样本：同品牌型号差一个 Pro（Mate 60 Pro vs Mate 60），叠加中英文品牌混写
+matcher_tfidf,0.60,A10,B05,0,0.9401,FP,负样本陷阱：同品牌名称与规格高度重合，仅型号差一个 Pro（14 Pro vs 14）
+matcher_tfidf,0.80,A01,B02,0,0.9384,FP,负样本陷阱：名称高度相似，仅型号差一个 Pro
+matcher_tfidf,0.80,A02,B10,0,0.8846,FP,负样本陷阱：名称仅末位数字不同（WH-1000XM5 vs WH-1000XM4），纯字符相似度极高
+matcher_tfidf,0.80,A09,B04,0,0.8058,FP,负样本：同品牌型号差一个 Pro（Mate 60 Pro vs Mate 60），叠加中英文品牌混写
+matcher_tfidf,0.80,A10,B05,0,0.9401,FP,负样本陷阱：同品牌名称与规格高度重合，仅型号差一个 Pro（14 Pro vs 14）

@@ -1,0 +1,7 @@
+algorithm,threshold,accuracy,tp,tn,fp,fn,total
+matcher_char,0.60,0.5000,2,7,3,6,18
+matcher_char,0.80,0.4444,1,7,3,7,18
+matcher_tfidf,0.60,0.7778,8,6,4,0,18
+matcher_tfidf,0.80,0.7778,8,6,4,0,18
+matcher_multi,0.60,1.0000,8,10,0,0,18
+matcher_multi,0.80,1.0000,8,10,0,0,18
